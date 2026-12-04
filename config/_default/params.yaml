@@ -42,3 +42,6 @@ hugoblox:
       style: ieee
   search:
     enable: true
+  locale:
+    # 言語ごとの長い日付表記（ja: 2026年11月18日 / en: November 18, 2026）
+    date_format: ':date_long'

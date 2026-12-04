@@ -9,22 +9,9 @@ tags:
   - Conference
   - VRST
   - SV
-# TODO: uncomment cover / image once featured.jpg is added
-# cover:
-#   image: "featured.jpg"
-#   position:
-#     x: 50
-#     y: 40
-#   overlay:
-#     enabled: true
-#     type: "gradient"
-#     opacity: 0.4
-#     gradient: "bottom"
-#   fade:
-#     enabled: true
-#     height: "80px"
-# image:
-#   caption: 'Presenting at VRST 2026'
+image:
+  focal_point: Top
+  caption: 'At the VRST 2026 venue'
 ---
 
 ## Overview

@@ -9,22 +9,9 @@ tags:
   - Conference
   - VRST
   - SV
-# TODO: 写真を featured.jpg として置いたら下の cover / image のコメントを外す
-# cover:
-#   image: "featured.jpg"
-#   position:
-#     x: 50
-#     y: 40
-#   overlay:
-#     enabled: true
-#     type: "gradient"
-#     opacity: 0.4
-#     gradient: "bottom"
-#   fade:
-#     enabled: true
-#     height: "80px"
-# image:
-#   caption: '(発表の様子)'
+image:
+  focal_point: Top
+  caption: '(VRST 2026 会場にて)'
 ---
 ## 概要
 
