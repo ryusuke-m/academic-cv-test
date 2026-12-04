@@ -1,7 +1,7 @@
 <meta name="google-site-verification" content="qrcHcoGplp6ZU1SaCUNHuDGbS0XuOUA8g3e7FtftHhA" />
 {{ if .Params.noindex }}<meta name="robots" content="noindex" />{{ end }}
 {{ if .IsHome }}
-{{- $a := site.Data.authors.me -}}
+{{- $a := hugo.Data.authors.me -}}
 {{- $same := slice -}}
 {{- range $a.links }}{{ if hasPrefix .url "http" }}{{ $same = $same | append .url }}{{ end }}{{ end -}}
 {{- $person := dict
